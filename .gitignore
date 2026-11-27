@@ -1,0 +1,7 @@
+# Ignore large installer binaries (GitHub 100MB limit)
+downloads/*.exe
+*.exe
+
+# OS generated files
+Thumbs.db
+.DS_Store
