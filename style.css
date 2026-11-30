@@ -637,6 +637,16 @@ body {
   gap: 28px;
 }
 
+.single-platform-grid {
+  display: flex !important;
+  justify-content: center !important;
+}
+
+.single-platform-grid .platform-card {
+  max-width: 580px;
+  width: 100%;
+}
+
 .platform-card {
   background: var(--bg-card);
   border: 1px solid var(--border);
